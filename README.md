@@ -48,6 +48,32 @@ Your receiving terminal should look something like this:
 
 ![receiver_terminal_output](receiver_terminal_output.png "get_started_with_CAN_on_Ubuntu")
 
+## Transmitting CAN Message in C++
+
+Another way to send CAN messages is through programs. This is what we need to run our robot. Download send_msg.cpp and put it somewhere dedicated to CAN.
+
+This C++ file can be built on the command line with:
+
+```bash
+# Install building tools if you have not already done so
+sudo apt update
+sudo apt install build-essential
+g++ send_msg.cpp -o send_msg
+```
+
+Now, we can run the code with:
+
+```bash
+./send_msg
+```
+
+And it should return:
+
+
+```bash
+CAN 'Hello World!' frame sent successfully on can0.
+```
+
 
 ## References
 
