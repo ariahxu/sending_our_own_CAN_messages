@@ -76,6 +76,16 @@ Your receiving terminal should look something similar to:
 
 Obviously, the output, instead, would be -13653.
 
+### Turning off Loopback Mode
+
+To turn off the loopback mode, run:
+
+```bash
+sudo ip link set can0 down
+sudo ip link set can0 type can loopback off
+sudo ip link set can0 up type can bitrate 1000000
+```
+
 ## Transmitting CAN Message in C++
 
 Another way to send CAN messages is through programs. This is what we need to run our robot. Download send_msg.cpp and put it somewhere dedicated to CAN.
