@@ -16,9 +16,8 @@ To enable CAN, open your terminal and run:
 
 ```bash
 # load the CAN kernel drivers
-modprobe can
-modprobe can_raw
-
+sudo modprobe can
+sudo modprobe can_raw
 ```
 ## Bringing Up CAN
 
