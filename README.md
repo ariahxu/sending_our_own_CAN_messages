@@ -99,7 +99,7 @@ And it should return:
 
 
 ```bash
-CAN 'Hello World!' frame sent successfully on can0.
+CAN '-13653' frame sent successfully on can0.
 ```
 
 
