@@ -40,13 +40,41 @@ If there is nothing returned, that means it is working.
 
 ## Sending From Command Line
 
-One of the ways to send message, is to send it from the terminal in your computer. For this part you will need to open the link below and follow similar steps to the Loopback Test Section (Link in Reference Section)
+One of the ways to send message, is to send it from the terminal in your computer. For this part you will follow similar steps to the Loopback Test Section (Link in Reference Section). But, I'm just going to write it with the changes so you don't have to figure out what to change.
+
+### Loopback Test
+
+You can use the loopback mode to test if PiCAN2 is working properly. You need to enable the loopback mode first.
+
+```bash
+sudo ip link set can0 down
+sudo ip link set can0 type can loopback on
+sudo ip link set can0 up type can bitrate 1000000
+```
+
+Now open two terminals, one as sender and one as receiver.
+
+In the receiver terminal, write:
+
+```bash
+candump can0
+```
+
+In the sender terminal, write:
+
+```bash
+cansend can0 0x401#-13653
+```
+
+### Output
 
 Your sending terminal should have no output.
 
-Your receiving terminal should look something like this:
+Your receiving terminal should look something similar to:
 
-![receiver_terminal_output](receiver_terminal_output.png "get_started_with_CAN_on_Ubuntu")
+![receiver_terminal_output](receiver_terminal_output.png "sending_our_own_CAN_messages")
+
+Obviously, the output, instead, would be -13653.
 
 ## Transmitting CAN Message in C++
 
