@@ -8,7 +8,7 @@ Now that you know how to send CAN messages, you should be good to go. But if you
 
 Link to the Sending CAN messages through Command Line: [CAN messages through Command Line](#sending-from-command-line).
 
-Link to the Transmitting CAN messages in C++: [Transmitting CAN messages in C++](#transmitting-can-message-in-c++).
+Link to the Transmitting CAN messages in C++: [Transmitting CAN messages in C++](#transmitting-can-message-in-code).
 
 ## Different Ways
 
@@ -100,7 +100,7 @@ sudo ip link set can0 up type can bitrate 1000000
 
 ---
 
-## Transmitting CAN Message in C++
+## Transmitting CAN Message in Code
 
 Another way to send CAN messages is through programs. This is what we need to run our robot. Download send_msg.cpp and put it in dedicated to CAN.
 
