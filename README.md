@@ -103,10 +103,14 @@ Another way to send CAN messages is through programs. This is what we need to ru
 This C++ file can be built on the command line with:
 
 ```bash
-# Install building tools if you have not already done so
+g++ send_msg.cpp -o send_msg
+```
+
+Be sure to install building tools if you have not already done so with:
+
+```bash
 sudo apt update
 sudo apt install build-essential
-g++ send_msg.cpp -o send_msg
 ```
 
 Now, we can run the code with:
