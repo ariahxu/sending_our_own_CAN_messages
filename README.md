@@ -4,6 +4,12 @@ Now that you know how to send CAN messages, you should be good to go. But if you
 
 **This is for people who have just finished the previous tutorial: https://github.com/robofest-troy/get_started_with_CAN_on_Ubuntu**
 
+## Table of Contents
+
+Link to the Sending CAN messages through Command Line: [CAN messages through Command Line](#sending-from-command-line).
+
+Link to the Transmitting CAN messages in C++: [Transmitting CAN messages in C++](#transmitting-can-message-in-c++).
+
 ## Different Ways
 
 To send CAN messages, there are many different ways. But this tutorial is just going to talk about two ways to send CAN messages.
@@ -124,7 +130,6 @@ And it should return:
 ```bash
 CAN '-13653' frame sent successfully on can0.
 ```
-
 
 ## References
 
