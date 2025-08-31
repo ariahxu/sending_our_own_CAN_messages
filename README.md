@@ -39,6 +39,8 @@ If there is nothing returned, that means it is working.
 
 ## Sending From Command Line
 
+**Under Construction**
+
 One of the ways to send message, is to send it from the terminal in your computer. For this part you will follow similar steps to the Loopback Test Section (Link in Reference Section). But, I'm just going to write it with the changes so you don't have to figure out what to change.
 
 ### Loopback Test
@@ -85,9 +87,11 @@ sudo ip link set can0 type can loopback off
 sudo ip link set can0 up type can bitrate 1000000
 ```
 
+---
+
 ## Transmitting CAN Message in C++
 
-Another way to send CAN messages is through programs. This is what we need to run our robot. Download send_msg.cpp and put it somewhere dedicated to CAN.
+Another way to send CAN messages is through programs. This is what we need to run our robot. Download send_msg.cpp and put it in dedicated to CAN.
 
 This C++ file can be built on the command line with:
 
@@ -105,7 +109,6 @@ Now, we can run the code with:
 ```
 
 And it should return:
-
 
 ```bash
 CAN '-13653' frame sent successfully on can0.
