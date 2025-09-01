@@ -1,6 +1,6 @@
 # sending_our_own_CAN_messages
 
-Now that you know how to send CAN messages, you should be good to go. But if you're still having some trouble with understanding how to send a message, this tutorial should help you get a better understanding.
+Now that you know how to send CAN messages, you should be good to go. But if you're still having some trouble with understanding how to send a message, this tutorial should help you get a better understanding. For this example I will be referencing IMR Motor Control (Link in References Section)
 
 **This is for people who have just finished the previous tutorial: https://github.com/robofest-troy/get_started_with_CAN_on_Ubuntu**
 
@@ -133,8 +133,8 @@ CAN '-13653' frame sent successfully on can0.
 
 ## References
 
-* https://docs.nvidia.com/jetson/archives/r35.4.1/DeveloperGuide/text/HR/ControllerAreaNetworkCan.html
-* https://notes.rdu.im/system/linux/canbus/#loopback-test
-* https://github.com/robofest-troy/get_started_with_CAN_on_Ubuntu
-* [Generated Code Reference](https://www.google.com/search?q=how+to+send+the+same+can+frame+in+c%2B%2B+code&client=ubuntu-sn&hs=8fs&sca_esv=1f08cea1075aad4d&channel=fs&sxsrf=AE3TifOHJLaTXNMl3KYW0dQ3-zk60f2K4w%3A1756668955172&udm=50&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZud1z6kQpMfoEdCJxnpm_3W-pLdZZVzNY_L9_ftx08kwv-_tUbRt8pOUS8_MjaceHuSAD6YvWZ0rfFzwmtmaBgLepZn2IJkVH-w3cPU5sPVz9l1Pp06apNShUnFfpGUJOF8p91U6HxH3ukND0OVTTVy0CGuHNdViLZqynGb0mLSRGeGVO46qnJ_2yk3F0uV6R6BW9rQ&aep=1&ntc=1&sa=X&ved=2ahUKEwjrnr7o5bWPAxVPMdAFHTInAS8Q2J8OegQIERAD&biw=1854&bih=963&dpr=2&mtid=JKS0aO7xJrquptQPlvmQgA4&mstk=AUtExfABw4y-2KQecQlqdbrCYK35jjV00lMyUL02bbfrTtgSjV_SWWohcbm7i3CKNu_ALwG13Iw3MmaKiWlw73aybDLqdor87GjZ-jsdyk5TFKopaN_5DE2iGLBKax8vtn0qHLLQ3uisHpc34VO-Pi6rkcfy2BhNOuY71aOk1paE_8RlXKGRgUj9bk1uGrq2djf6bD-isbb1bg7cUImziAWtG-g338Td4tY_uZq-s5YIKWlakHG0B4jTZz-yJuwI8YEqG5_UJ68LyZeexC-QJm8Bji4bS-7uS8DYSBuYFIRypRBJ7B1tbQjmA464mhk5GC8pCYZskWrkTOHTVHPKe_ES7dZnixfEgIgTWcWqPHqCnm8XPQfogXjf3OGSwqxT3xgaPXyPrdt3Gb9cWeJXEYUX1Vy1610_5Nn7yTOXt48BxAlwEs77J8Dztog20VRLvBMo-MeKNduVhRc&csuir=1
-)
+* [Controller Area Network](https://docs.nvidia.com/jetson/archives/r35.4.1/DeveloperGuide/text/HR/ControllerAreaNetworkCan.html)
+* [Loopback Test](https://notes.rdu.im/system/linux/canbus/#loopback-test)
+* [get_started_with_CAN_on_Ubuntu](https://github.com/robofest-troy/get_started_with_CAN_on_Ubuntu)
+* [Generated Code Reference](https://www.google.com/search?q=how+to+send+the+same+can+frame+in+c%2B%2B+code&client=ubuntu-sn&hs=8fs&sca_esv=1f08cea1075aad4d&channel=fs&sxsrf=AE3TifOHJLaTXNMl3KYW0dQ3-zk60f2K4w%3A1756668955172&udm=50&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZud1z6kQpMfoEdCJxnpm_3W-pLdZZVzNY_L9_ftx08kwv-_tUbRt8pOUS8_MjaceHuSAD6YvWZ0rfFzwmtmaBgLepZn2IJkVH-w3cPU5sPVz9l1Pp06apNShUnFfpGUJOF8p91U6HxH3ukND0OVTTVy0CGuHNdViLZqynGb0mLSRGeGVO46qnJ_2yk3F0uV6R6BW9rQ&aep=1&ntc=1&sa=X&ved=2ahUKEwjrnr7o5bWPAxVPMdAFHTInAS8Q2J8OegQIERAD&biw=1854&bih=963&dpr=2&mtid=JKS0aO7xJrquptQPlvmQgA4&mstk=AUtExfABw4y-2KQecQlqdbrCYK35jjV00lMyUL02bbfrTtgSjV_SWWohcbm7i3CKNu_ALwG13Iw3MmaKiWlw73aybDLqdor87GjZ-jsdyk5TFKopaN_5DE2iGLBKax8vtn0qHLLQ3uisHpc34VO-Pi6rkcfy2BhNOuY71aOk1paE_8RlXKGRgUj9bk1uGrq2djf6bD-isbb1bg7cUImziAWtG-g338Td4tY_uZq-s5YIKWlakHG0B4jTZz-yJuwI8YEqG5_UJ68LyZeexC-QJm8Bji4bS-7uS8DYSBuYFIRypRBJ7B1tbQjmA464mhk5GC8pCYZskWrkTOHTVHPKe_ES7dZnixfEgIgTWcWqPHqCnm8XPQfogXjf3OGSwqxT3xgaPXyPrdt3Gb9cWeJXEYUX1Vy1610_5Nn7yTOXt48BxAlwEs77J8Dztog20VRLvBMo-MeKNduVhRc&csuir=1)
+* [IMR Page 45](https://www.infineon.com/assets/row/public/documents/24/44/infineon-ug091243-mobile-robot-imr-motor-control-using-demo-imr-mtrctrl-v1-and-demo-angle-sens-v1-usermanual-en.pdf)
