@@ -1,6 +1,6 @@
 # Overview
 
-Now that you know how to send CAN messages, you should be good to go. But if you're still having some trouble with understanding how to send a message, this tutorial should help you get a better understanding. To send CAN messages, there are many different ways. But this tutorial is just going to talk about two ways to send CAN messages. For this example I will be referencing IMR Motor Control (Link in References Section). In this, we will be send messages in hexa decimal. We will be using the following tutorial: [CAN Message Calculation](https://github.com/robofest-troy/homework_CAN_message_calculation).
+Now that you know how to send CAN messages, you should be good to go. But if you're still having some trouble with understanding how to send a message, this tutorial should help you get a better understanding. To send CAN messages, there are many different ways. But this tutorial is just going to talk about two ways to send CAN messages. For this example I will be referencing IMR Motor Control (Link in References Section). In this, we will be send messages in hexa decimal. We will be using the following tutorial: [**CAN Message Calculation**](https://github.com/robofest-troy/homework_CAN_message_calculation).
 
 **This is for people who have just finished the previous tutorial: https://github.com/robofest-troy/get_started_with_CAN_on_Ubuntu**
 
