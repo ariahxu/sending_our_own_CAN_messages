@@ -10,7 +10,7 @@ Link to the Sending CAN messages through Command Line: [CAN messages through Com
 
 Link to the Transmitting CAN messages in C++: [Transmitting CAN messages in C++](#transmitting-can-message-in-code).
 
-## Enabling CAN
+# Enabling CAN
 
 **These commands are referenced from Nvidia (Link in Reference Section).**
 
@@ -24,7 +24,7 @@ sudo modprobe can_raw
 
 ---
 
-## Bringing Up CAN
+# Bringing Up CAN
 
 By default, all CAN interfaces are down by default, and we need to bring them up before use it. To do this, run: 
 
@@ -44,13 +44,13 @@ If there is nothing returned, that means it is working.
 
 ---
 
-## Sending From Command Line
+# Sending From Command Line
 
 **Under Construction**
 
 One of the ways to send message, is to send it from the terminal in your computer. For this part you will follow similar steps to the Loopback Test Section (Link in Reference Section). But, I'm just going to write it with the changes so you don't have to figure out what to change.
 
-### Loopback Test
+## Loopback Test
 
 You can use the loopback mode to test if PiCAN2 is working properly. You need to enable the loopback mode first.
 
@@ -74,7 +74,7 @@ In the sender terminal, write:
 cansend can0 0x401#-13653
 ```
 
-### Output
+## Output
 
 Your sending terminal should have no output.
 
@@ -84,7 +84,7 @@ Your receiving terminal should look something similar to:
 
 Obviously, the output, instead, would be -13653.
 
-### Turning off Loopback Mode
+## Turning off Loopback Mode
 
 To turn off the loopback mode, run:
 
@@ -96,7 +96,7 @@ sudo ip link set can0 up type can bitrate 1000000
 
 ---
 
-## Transmitting CAN Message in Code
+# Transmitting CAN Message in Code
 
 Another way to send CAN messages is through programs. This is what we need to run our robot. Download send_msg.cpp and put it in dedicated to CAN.
 
@@ -127,7 +127,7 @@ And it should return:
 CAN '-13653' frame sent successfully on can0.
 ```
 
-## References
+# References
 
 * [Controller Area Network](https://docs.nvidia.com/jetson/archives/r35.4.1/DeveloperGuide/text/HR/ControllerAreaNetworkCan.html)
 * [Loopback Test](https://notes.rdu.im/system/linux/canbus/#loopback-test)
