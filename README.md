@@ -72,17 +72,17 @@ CAN '-13653' frame sent successfully on can0.
 
 This is what we need to run our robot. Download hello_pycan.py and put it in dedicated to CAN.
 
-Be sure to install building tools if you have not already done so with:
+Be sure to install python3 and python-can if you have not already done so with:
 
 ```bash
-sudo apt update
-sudo apt install build-essential
+sudo apt install python3-pip
+sudo apt install python3-can
 ```
 
 Now, we can run the code with:
 
 ```bash
-python3 hello_pycan .py
+python3 hello_pycan.py
 ```
 
 And it should return:
