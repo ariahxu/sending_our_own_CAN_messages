@@ -43,7 +43,7 @@ If there is nothing returned, that means it is working.
 
 # Transmitting CAN Message w/ C++
 
-This is what we need to run our robot. Download send_msg.cpp and put it in dedicated to CAN.
+This is what we need to run our robot. Download send_msg.cpp and put it in a folder dedicated to CAN.
 
 This C++ file can be built on the command line with:
 
