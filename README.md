@@ -31,6 +31,9 @@ To see if a CAN is up or not, send a message using it as shown below:
 
 ```bash
 # send on one terminal
+#      device ID message
+#        |    |     |
+#        v    v     v
 cansend can0 123#abcdabcd
 ```
 
