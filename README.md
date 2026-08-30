@@ -40,8 +40,11 @@ cansend can0 123#abcdabcd
 If there is nothing returned, that means it is working. However, if you want to see the message sent in real-time. Run:
 
 ```bash
+# send in separate terminal
 candump can0
 ```
+
+Now run the cansend command again. You should see the message print in the candump terminal.
 
 ---
 
