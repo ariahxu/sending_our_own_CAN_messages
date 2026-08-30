@@ -37,10 +37,22 @@ To see if a CAN is up or not, send a message using it as shown below:
 cansend can0 123#abcdabcd
 ```
 
-If there is nothing returned, that means it is working. However, if you want to see the message sent in real-time. Run:
+If there is nothing returned, that means it is working. If you want to, you can bring can0 down with the command:
 
 ```bash
-# send in separate terminal
+sudo ip link set can0 down
+```
+
+However, if you want to see the message sent in real-time, you must bring down your previous CAN interface and tweak the commands a little. Run:
+
+```bash
+sudo ip link set can0 type can bitrate 500000 loopback on
+sudo ip link set can0 up
+```
+
+Now, in another terminal, run:
+
+```bash
 candump can0
 ```
 
