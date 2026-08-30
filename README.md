@@ -43,7 +43,7 @@ If there is nothing returned, that means it is working. If you want to, you can 
 sudo ip link set can0 down
 ```
 
-However, if you want to see the message sent in real-time, you must bring down your previous CAN interface and tweak the commands a little. Run:
+**However**, if you want to see the message sent in real-time, you must bring down your previous CAN interface and tweak the commands a little. Run:
 
 ```bash
 sudo ip link set can0 type can bitrate 500000 loopback on
