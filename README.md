@@ -37,7 +37,11 @@ To see if a CAN is up or not, send a message using it as shown below:
 cansend can0 123#abcdabcd
 ```
 
-If there is nothing returned, that means it is working.
+If there is nothing returned, that means it is working. However, if you want to see the message sent in real-time. Run:
+
+```bash
+candump can0
+```
 
 ---
 
